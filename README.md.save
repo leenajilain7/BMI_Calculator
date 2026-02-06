@@ -1,0 +1,65 @@
+<<<<<<< HEAD
+# bmi_app
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+=======
+# BMI-Calculator
+
+
+This BMI Calculator is a sleek and user-friendly mobile application developed using Flutter, designed to help users quickly calculate their Body Mass Index (BMI) based on key health inputs.
+
+The app allows users to:
+
+Select gender (Male / Female)
+
+Adjust height using an interactive slider
+
+Increase or decrease weight and age with intuitive buttons
+
+Instantly view the calculated BMI value in real time
+
+The interface follows a modern dark theme UI, ensuring good readability and a smooth user experience. Flutter’s state management enables real-time updates as the user changes values, making the app responsive and efficient.
+
+This project demonstrates:
+
+Effective use of Flutter widgets
+
+Stateful widget management
+
+Clean UI layout and component reuse
+
+Practical implementation of mathematical logic in a mobile app
+
+Overall, the BMI Calculator is a simple yet effective health utility app that showcases Flutter development skills and clean UI design principles.
+>>>>>>> 4c251c5a28b0bfdb8460be9a838c031c64574ec6
+# BMI Calculator
+
+A Flutter-based BMI Calculator application that allows users to calculate their Body Mass Index using height, weight, age, and gender inputs. The app features a modern dark-themed UI with real-time updates and interactive controls.
+
+## Features
+- Gender selection (Male / Female)
+- Height slider input
+- Weight and age adjustment buttons
+- Real-time BMI calculation
+- Clean and responsive Flutter UI
+
+## Technologies Used
+- Flutter
+- Dart
+
+## Author
+Leena Jilain
+
