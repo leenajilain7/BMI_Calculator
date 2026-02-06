@@ -1,33 +1,20 @@
-# bmi_app
+# BMI Calculator
 
-A new Flutter project.
+A BMI Calculator mobile application developed using Flutter that helps users calculate their Body Mass Index (BMI) based on height, weight, age, and gender. The app provides real-time BMI results through an interactive and user-friendly interface with a modern dark-themed design.
 
-## Getting Started
+## Features
+- Gender selection (Male / Female)
+- Height selection using a slider
+- Weight and age adjustment with buttons
+- Instant BMI calculation
+- Clean and responsive UI
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## Purpose
+This project was created to practice Flutter UI development, state management, and basic health-related calculations in a mobile application.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# bmi_app
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# BMI_Calculator
+## Author
+Leena Jilain
